@@ -1,0 +1,302 @@
+# AI-Powered Job Search Workflow & Live Market Research
+**Target Domains:** Software Engineer · AI / Generative AI Engineer · Backend Engineer · Python Developer · ML Engineer · Full-Stack Developer  
+**Candidate Experience Filter:** Fresher, Internship, Entry-Level, 0–2 Years  
+**Location Filter:** India (On-site / Hybrid / Remote) & Global Remote  
+**Research & Verification Date:** 2026-11-28 (via Firecrawl MCP: `jobs_search`, `firecrawl_search`, `firecrawl_scrape`, `people_company_enrich`)
+
+---
+
+## Table of Contents
+1. [Executive Summary & Discovery Methodology](#1-executive-summary--discovery-methodology)
+2. [Comprehensive List of Verified Active Job Opportunities (13 Roles)](#2-comprehensive-list-of-verified-active-job-opportunities-13-roles)
+3. [Ranked Top 10 Matching Opportunities](#3-ranked-top-10-matching-opportunities)
+4. [Filtered-Out & Expired Postings (Quality Audit)](#4-filtered-out--expired-postings-quality-audit)
+5. [Company Research Reports (Shortlisted Employers)](#5-company-research-reports-shortlisted-employers)
+6. [Technical Skill Gap Analysis](#6-technical-skill-gap-analysis)
+7. [Resume Customization Recommendations](#7-resume-customization-recommendations)
+8. [Customized Cover Letters & Application Emails](#8-customized-cover-letters--application-emails)
+9. [Structured Application Workflow (Human-in-the-Loop)](#9-structured-application-workflow-human-in-the-loop)
+10. [Job Application Tracker](#10-job-application-tracker)
+11. [Repeatable Daily Job-Search Automation (24–72h Cycle)](#11-repeatable-daily-job-search-automation-2472h-cycle)
+
+---
+
+## 1. Executive Summary & Discovery Methodology
+
+Using real-time Firecrawl discovery across official ATS boards (Workable, Lever, Greenhouse, Ashby), job platforms (Wellfound, Indeed India, LinkedIn Jobs, Naukri), and company career sites (`hevodata.com/careers/`, `apply.workable.com/digitals/`), **19 candidate leads** were audited live on **2026-11-28**:
+
+- **13 Verified Active & Relevant Roles (0–2 Years / Entry-Level / Fresher / Intern)** passed experience, location, status, and deduplication filters.
+- **6 Leads Were Excluded** after live page verification revealed closed postings (`404 Not Found`), higher experience requirements (`3–5+ years`), or unpaid terms.
+
+### Scoring Rubric (0–100%)
+Each verified role is scored using weighted criteria aligned with the target profile:
+- **Technical Skill Match (40%)**: Overlap with Python, TypeScript/JS, FastAPI/Django/Node.js, REST APIs, SQL/NoSQL, Docker/Cloud, and AI/LLM/RAG/Agent stacks.
+- **Experience Fit (20%)**: Explicit acceptance of 0–2 years, freshers, or internships/projects.
+- **Role Relevance (15%)**: Direct alignment with AI Engineer, Backend Engineer, or Software Engineer tracks.
+- **Location & Flexibility (10%)**: India (Hyderabad, Bengaluru, Noida, Mumbai) or Remote.
+- **Compensation Transparency (5%)**: Disclosed salary/range vs. unlisted.
+- **Career Growth Potential (10%)**: Engineering mentorship, product ownership, and AI/backend learning curve.
+
+---
+
+## 2. Comprehensive List of Verified Active Job Opportunities (13 Roles)
+
+> **Verification Policy:** All fields below reflect only data directly observed on live postings and company profiles on 2026-11-28. Unlisted fields are marked `Not disclosed`.
+
+| # | Company Name | Job Title | Location | Experience | Salary | Required Skills | Posted Date | Deadline | Direct Application / Listing Link | Company Website | LinkedIn Profile |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Digitals AI Inc.** | Generative AI Engineer - Freshers 2026/27 (CS or AI Only) | Hyderabad, Telangana, India (Hybrid) | 0–3 yrs / Freshers & Recent Grads | Not disclosed | Python, FastAPI/Flask/Django, LLMs (OpenAI/Claude/Gemini), RAG, Vector DBs, LangChain, LangGraph, LlamaIndex, AWS, REST APIs, Git | 2026-11-27 (1 day ago) | Not disclosed | [Workable Posting](https://apply.workable.com/digitals/j/DFC5FDEFE5/) · [Direct Apply](https://apply.workable.com/digitals/j/DFC5FDEFE5/apply/) | https://digitals.ai/ | https://www.linkedin.com/company/digitals-ai |
+| 2 | **Thrifty AI** | AI Engineer (SDE I) | Noida, UP, India (In-person + WFH flexibility) | 1–3 yrs (internships, hackathons & projects welcome) | Up to ₹10,00,000 / year | Python, FastAPI, LLMs, RAG, Vector DBs, AI Agents, Tool Calling, Multi-agent workflows, LangChain, LangGraph, CrewAI, AutoGen, LlamaIndex, OpenAI APIs, Hugging Face | 2026-11-23 | Not disclosed | [Indeed India](https://in.indeed.com/viewjob?jk=fc04896bf927a8ac) | http://www.thriftyai.com | http://www.linkedin.com/company/thrifty-ai |
+| 3 | **Bask Health** | Junior Applied AI Engineer | Remote | 0–2 yrs (internships, coursework, projects, OSS count) | Not disclosed | Python, TypeScript, JavaScript, REST APIs, LLMs, Prompt Engineering, Structured Outputs, Git | Active (verified 2026-11-28) | Not disclosed | [Workable Posting](https://apply.workable.com/bask-health-1/j/B5B71C8A22/) | https://bask.health/ | http://www.linkedin.com/company/bask-health |
+| 4 | **Blue Machines AI** | AI Data Engineer (Speech & Language) | Bengaluru, Karnataka, India (On-site) | 1–2 yrs (strong internships or OSS count) | Not disclosed | Python, Linux, Bash, Git, Hugging Face Datasets, pandas/Polars, STT/TTS/LLM data & evals, Ray/Spark/Dask, Cloud Object Storage | 2026-11-19 (`open`) | Not disclosed | [Workable Board](https://jobs.workable.com/view/vydouyD9TWFkApLwTbhnYc/ai-data-engineer-(speech-%26-language)-in-bengaluru-at-blue-machines-ai) | https://bluemachines.ai/ | http://www.linkedin.com/company/bluemachines |
+| 5 | **Quixta** | Junior Backend & Data Developer | Remote (India) | 1 yr listed / 1–3 yrs in JD (internships & projects count) | ₹8,00,000 – ₹11,00,000 / year | Python, Django, SQL, REST APIs, Git, Pandas, Docker | ~4 weeks ago (Recruiter recently active) | Not disclosed | [Wellfound](https://wellfound.com/jobs/4943182-junior-backend-data-developer) | http://www.quixta.com | http://www.linkedin.com/company/quixta |
+| 6 | **Hevo Data** | SDE I (Engineering – Backend) | Bengaluru, Karnataka, India (On-site) | 0–1 yrs (B.Tech CS, internships in integrations/data tools) | Not disclosed | Java / TypeScript / Python, OOP, REST APIs, JSON, Data Pipelines, Concurrency, DSA | Active (verified 2026-11-28) | Not disclosed | [Lever Posting](https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a) · [Direct Apply](https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a/apply) | http://www.hevodata.com | http://www.linkedin.com/company/hevodata |
+| 7 | **Bask Health** | Junior Backend Engineer | Remote | 0–2 yrs (internships, freelance, projects, OSS count) | Not disclosed | TypeScript, Node.js, SQL, REST APIs, AWS, SST, tRPC, Prisma, Drizzle, Git | Active (verified 2026-11-28) | Not disclosed | [Workable Posting](https://apply.workable.com/bask-health-1/j/007CBE9F1D/) | https://bask.health/ | http://www.linkedin.com/company/bask-health |
+| 8 | **Hevo Data** | Associate Software Development Engineer (SDE) Intern | Bengaluru, Karnataka, India (On-site) | Fresher / Intern (B.Tech CS) | Not disclosed | Java / TypeScript / Python, OOP, REST APIs, Data Pipelines, AI internal tools, DSA | Active (verified 2026-11-28) | Not disclosed | [Lever Posting](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) · [Direct Apply](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a/apply) | http://www.hevodata.com | http://www.linkedin.com/company/hevodata |
+| 9 | **Redshot Labs** | Junior Python Developer | Remote (Everywhere; US Central Time 9am–5pm) | 0–2 yrs (1 yr listed) | $14,000 – $20,000 / year (Contract) | Python, FastAPI, REST APIs, Web Scraping (BS4/Scrapy/Playwright), AI/LLM plus; Fluent US-accent English required | ~3 days ago | Not disclosed | [Wellfound](https://wellfound.com/jobs/5137371-junior-python-developer) | Not disclosed ([Wellfound Profile](https://wellfound.com/company/redshot-labs)) | Not confirmed |
+| 10 | **IQ Vector AI** | Junior AI Engineer | Remote (Everywhere; ~20 hrs/wk part-time) | 1 yr listed (BSc/MSc/PhD students & recent grads) | £18,000 / year | Python, SQL, LLMs, Multi-agent workflows, Webhooks, ML/Data Science | ~2 weeks ago | Not disclosed | [Wellfound](https://wellfound.com/jobs/5044732-junior-ai-engineer) · [Form](https://baserow.io/form/5dGFgfNPjhbG9qpSw8A3yGNK72vJQkGmkr__j_qmyn8) | Not disclosed ([Wellfound Profile](https://wellfound.com/company/iq-vector-ai)) | Not confirmed |
+| 11 | **Frequency.cx** | AI Engineer | Mumbai, Maharashtra, India (On-site) | 2 yrs | Not disclosed | Python, TensorFlow, PyTorch, Scikit-learn, NLP, Deep Learning, LLMs, Vector DBs, AWS, APIs | Reposted ~2 months ago (Recruiter active) | Not disclosed | [Wellfound](https://wellfound.com/jobs/4299539-ai-engineer) | https://frequency.cx/ | https://in.linkedin.com/company/frequency-cx |
+| 12 | **Quixta** | Junior Next.js Developer | Remote (India) | 1 yr listed / 1–3 yrs in JD (internships & projects count) | ₹8,00,000 – ₹11,00,000 / year | JavaScript, TypeScript, React.js, Next.js, Tailwind CSS, HTML/CSS, REST APIs, Git | ~4 weeks ago (Recruiter recently active) | Not disclosed | [Wellfound](https://wellfound.com/jobs/4943180-junior-next-js-developer) | http://www.quixta.com | http://www.linkedin.com/company/quixta |
+| 13 | **LRN Corporation** | Software Developer Associate | Mumbai, Maharashtra, India (Combined Onsite & Remote) | Entry/Associate (Angular experience) | Not disclosed | Angular, JavaScript, HTML, CSS, RESTful APIs, Git, AI LLM preferred | 2026-11-15 (`open`) | Not disclosed | [Workable Board](https://jobs.workable.com/view/bM5zqxdHbVCNXJmw189jTd/software-developer-associate-in-mumbai-at-lrn-corporation) | http://www.lrn.com | http://www.linkedin.com/company/lrn |
+
+---
+
+## 3. Ranked Top 10 Matching Opportunities
+
+| Rank | Company | Role | Match Score | Location | Experience | Key Match Drivers | Direct Link |
+|---|---|---|---|---|---|---|---|
+| **1** | **Digitals AI Inc.** | Generative AI Engineer (Freshers 2026/27) | **96%** | Hyderabad (Hybrid) | 0–3 yrs / Fresher | Fresh (1 day old); exact overlap with Python, FastAPI/Django/Flask, LangChain/LangGraph, RAG, Vector DBs, AWS. | [Apply](https://apply.workable.com/digitals/j/DFC5FDEFE5/) |
+| **2** | **Thrifty AI** | AI Engineer (SDE I) | **94%** | Noida (In-person + WFH flex) | 1–3 yrs (Projects/Internships OK) | Explicit SDE I role; LangChain/LangGraph/LlamaIndex + RAG + FastAPI + Vector DBs; clear ₹10 LPA cap. | [Apply](https://in.indeed.com/viewjob?jk=fc04896bf927a8ac) |
+| **3** | **Bask Health** | Junior Applied AI Engineer | **92%** | Remote | 0–2 yrs | Built specifically for 0–2 yrs; Python/TypeScript + LLM integrations + REST APIs + structured outputs + AI-first eng team. | [Apply](https://apply.workable.com/bask-health-1/j/B5B71C8A22/) |
+| **4** | **Blue Machines AI** | AI Data Engineer (Speech & Language) | **90%** | Bengaluru (On-site) | 1–2 yrs (Internships/OSS OK) | High-growth Indic Speech/LLM AI startup; Python, Linux, Git, HF Datasets, LLM-as-judge evals, Ray/Spark. | [Apply](https://jobs.workable.com/view/vydouyD9TWFkApLwTbhnYc/ai-data-engineer-(speech-%26-language)-in-bengaluru-at-blue-machines-ai) |
+| **5** | **Quixta** | Junior Backend & Data Developer | **89%** | Remote (India) | 1 yr (Internships/Projects OK) | Remote India; ₹8L–₹11L transparent pay; Python, Django, SQL, REST APIs, Pandas, Docker. | [Apply](https://wellfound.com/jobs/4943182-junior-backend-data-developer) |
+| **6** | **Hevo Data** | SDE I (Backend) | **88%** | Bengaluru (On-site) | 0–1 yrs | Funded ($43M) SaaS data-pipeline product company; Java/TypeScript/Python + REST APIs + Data Pipelines. | [Apply](https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a) |
+| **7** | **Bask Health** | Junior Backend Engineer | **87%** | Remote | 0–2 yrs | Explicit 0–2 yrs remote backend role; TypeScript, Node.js, SQL, AWS, SST, Prisma/Drizzle. | [Apply](https://apply.workable.com/bask-health-1/j/007CBE9F1D/) |
+| **8** | **Hevo Data** | Associate SDE Intern | **85%** | Bengaluru (On-site) | Fresher / Intern | Fresher-friendly backend/connector role that also includes building internal AI tools for business teams. | [Apply](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) |
+| **9** | **Redshot Labs** | Junior Python Developer | **83%** | Remote (US CST) | 0–2 yrs | Fresh (3 days old); Python + FastAPI + scraping + AI/LLM plus ($14k–$20k). Caveat: US CST shift & strict American accent requirement. | [Apply](https://wellfound.com/jobs/5137371-junior-python-developer) |
+| **10** | **IQ Vector AI** | Junior AI Engineer | **81%** | Remote | 1 yr / Recent Grad | Python + SQL + multi-agent LLM workflows (£18k/yr). Caveat: part-time (~20 hrs/wk) collaboration model. | [Apply](https://wellfound.com/jobs/5044732-junior-ai-engineer) |
+
+---
+
+## 4. Filtered-Out & Expired Postings (Quality Audit)
+
+During live verification, the following discovered postings were **excluded** to preserve shortlist quality:
+
+| Company | Role | Source URL | Reason Excluded |
+|---|---|---|---|
+| **Hevo Data** | Associate SDE (Bengaluru & Pune) | `jobs.lever.co/hevodata/3c5b31e4-...`, `21fbe701-...` | Returned `404 Not Found` on Lever (closed/expired). |
+| **Trackier** | Machine Learning Engineer (Founding ML Hire) | `jobs.workable.com/view/t6jWvKghJhEPNcPNf5GXRQ/...` | Requires **3–5 years** production ML experience. |
+| **Volga Partners** | AI/ML Engineer - Production AI & LLM Systems | `jobs.workable.com/view/62N6ZL1GjmX45H7iiqhzxE/...` | Requires **3+ years** hands-on AI/ML experience. |
+| **Birg / rthmc** | AI Engineer (Contractor) | `jobs.workable.com/view/aGNX7acvhP3DiidTHSwvs2/...` | Requires **5+ years** software + 2+ yrs LLM shipping. |
+| **AuxoAI** | AI Engineer | `wellfound.com/jobs/5127203-ai-engineer` | Requires **3 years** experience. |
+| **Keysight Technologies** | IT Engineer, Software, Entry | `naukri.com/...111126504689` | Listed as **Unpaid** internship on Naukri. |
+
+---
+
+## 5. Company Research Reports (Shortlisted Employers)
+
+### 5.1 Digitals AI Inc.
+- **Website / LinkedIn:** https://digitals.ai/ · https://www.linkedin.com/company/digitals-ai
+- **Stage & Industry:** AI Solutions & Marketplace Startup · Generative AI / SaaS
+- **What it builds & solves:** Operates both an AI marketplace (`digitals.ai`, aggregating AI tools, cloud GPUs, AI APIs, and services) and vertical AI SaaS products including Hiry AI, Finy AI, ZSocial AI, Shopy AI, and TrueFt AI.
+- **Tech Stack:** Python, FastAPI, Flask, Django, LangChain, LangGraph, LlamaIndex, OpenAI, Anthropic Claude, Google Gemini, Vector Databases, AWS.
+- **Culture & Other Roles:** Actively recruiting 2026/27 CS/AI freshers in Hyderabad (Hybrid). Also hiring Management Trainees and Sales Executive on [Workable](https://apply.workable.com/digitals/).
+
+### 5.2 Thrifty AI
+- **Website / LinkedIn:** http://www.thriftyai.com · http://www.linkedin.com/company/thrifty-ai
+- **Stage & Industry:** Early-stage startup (~11 employees, founded 2023, Ahmedabad HQ / Noida engineering office) · Conversational & Agentic AI
+- **What it builds & solves:** Builds enterprise AI assistants, digital avatars / human-like AI simulations, omnichannel customer experience automation, and agentic L&D/sales training systems.
+- **Tech Stack:** Python, FastAPI, LLMs, RAG, Vector DBs, LangChain, LangGraph, CrewAI, AutoGen, LlamaIndex, Hugging Face, React.
+- **Culture & Other Roles:** Founder-close product engineering team emphasizing rapid prototyping, experimentation, and end-to-end ownership.
+
+### 5.3 Bask Health
+- **Website / LinkedIn:** https://bask.health/ · http://www.linkedin.com/company/bask-health
+- **Stage & Industry:** Growth-stage SaaS startup (~89 employees, US-based, remote engineering) · Healthcare / Telehealth Infrastructure
+- **What it builds & solves:** White-label, API-first telehealth platform connecting patient onboarding, asynchronous clinical workflows, pharmacy fulfillment, and D2C commerce storefronts.
+- **Tech Stack:** TypeScript, Node.js, Python, JavaScript, AWS, SST (serverless), tRPC, Prisma, Drizzle, SQL, LLM APIs.
+- **Culture & Other Roles:** Explicitly describes its engineering culture as "AI-first and builder-led" (daily use of AI coding tools with strong testing/reliability guardrails and HIPAA awareness). Actively hiring multiple remote roles including both **Junior Applied AI Engineer** and **Junior Backend Engineer**.
+
+### 5.4 Blue Machines AI
+- **Website / LinkedIn:** https://bluemachines.ai/ · http://www.linkedin.com/company/bluemachines
+- **Stage & Industry:** Early-stage funded/growing startup (~53 employees, founded 2025, Bengaluru HQ) · Enterprise Voice & Multilingual AI
+- **What it builds & solves:** Builds enterprise voice and conversational AI agents tailored for Indian languages and code-mixed speech (CX, back-office automation, and assist workflows).
+- **Tech Stack:** Python, Linux/Bash, Hugging Face Datasets, pandas/Polars, PyTorch/audio tooling (`librosa`, `torchaudio`, `ffmpeg`), Ray/Spark/Dask, cloud object storage, STT/TTS/LLM evaluation pipelines.
+- **Culture & Other Roles:** High-velocity ML/data engineering culture focused on reproducible data pipelines, Indic script handling, and automated LLM-as-judge evaluations.
+
+### 5.5 Quixta
+- **Website / LinkedIn:** http://www.quixta.com · http://www.linkedin.com/company/quixta
+- **Stage & Industry:** Small B2B SaaS / Digital Product & Marketing Studio (11–50 employees, ~18 enriched, founded 2015, Bengaluru HQ, remote-first in India)
+- **What it builds & solves:** Helps businesses build and scale their digital presence across web, mobile, and backend data workflows.
+- **Tech Stack:** Python, Django, SQL, Pandas, Docker, REST APIs, Next.js, TypeScript, Tailwind CSS.
+- **Culture & Other Roles:** Mentorship-friendly remote India engineering team. Also hiring **Junior Next.js Developer** (`₹8L–₹11L`), **Junior React Native Developer**, and **Mid-Level Backend, Data & ML Developer** (`₹15L–₹19L`) on Wellfound.
+
+### 5.6 Hevo Data
+- **Website / LinkedIn:** http://www.hevodata.com · http://www.linkedin.com/company/hevodata
+- **Stage & Industry:** Established SaaS Product Company (~240 employees, founded 2017, $43M total funding, San Francisco HQ with major Bengaluru & Pune engineering hubs) · Data Integration / Automated ETL
+- **What it builds & solves:** No-code, fault-tolerant real-time data pipeline platform (ELT/CDC/Reverse ETL) syncing SaaS apps and databases into Snowflake, BigQuery, Redshift, and data lakes.
+- **Tech Stack:** Java, Python, TypeScript, Django, AWS, MongoDB, Snowflake, REST APIs, distributed data pipelines.
+- **Culture & Other Roles:** Structured mentorship for freshers and SDE-Is; strong focus on concurrency, API connector reliability, and internal AI productivity tools. Also hiring **SDE I**, **Associate SDE Intern**, **SDE II**, and **Platform Engineer** in Bengaluru.
+
+### 5.7 Redshot Labs
+- **Website / Profile:** https://wellfound.com/company/redshot-labs
+- **Stage & Industry:** Early-stage boutique AI & software consulting startup (1–10 employees, India/Delhi-NCR presence serving US clients)
+- **What it builds & solves:** B2B AI automation, web scraping/data extraction pipelines, and FastAPI backend services for clients.
+- **Tech Stack:** Python, FastAPI, BeautifulSoup, Scrapy, Selenium, Playwright, AWS, LLM APIs.
+- **Culture & Other Roles:** Remote-only, US Central Time overlap, direct client-facing communication (also hiring Business Operations Associate on Wellfound).
+
+### 5.8 IQ Vector AI
+- **Website / Profile:** https://wellfound.com/company/iq-vector-ai
+- **Stage & Industry:** Early-stage startup (1–10 employees, London HQ, globally remote) · Talent Intelligence & AI-Native Engineering
+- **What it builds & solves:** Talent intelligence OS, algorithmic sourcing engines, and automated B2B AI/data pipelines.
+- **Tech Stack:** Python, SQL, LLMs, Webhooks, Multi-agent orchestration tools.
+- **Culture & Other Roles:** Flat structure working directly with the CEO/founders; part-time remote friendly (~20 hrs/wk); also hiring **Autonomous AI & Control Systems Engineer**.
+
+---
+
+## 6. Technical Skill Gap Analysis
+
+Comparing the target skill inventory (Section 3 of specification) against the actual requirements of the **Top 10 Live Postings**:
+
+| Skill Category | Market Demand in Shortlist | Baseline Coverage | Identified Gaps & Action Items |
+|---|---|---|---|
+| **Core Languages** | **Python** (9/10 roles), **TypeScript/JS** (4/10), **Java** (Hevo) | Strong alignment (Python/TS/JS/Java) | Ensure clean OOP + DSA readiness in Python or Java for Hevo Data's connector/API interviews. |
+| **Backend Frameworks** | **FastAPI** (Digitals AI, Thrifty AI, Redshot), **Django** (Quixta), **Node.js/tRPC/Prisma/Drizzle** (Bask Health) | Strong alignment (FastAPI, Django, Node.js) | **Gap:** Serverless TypeScript tooling (**SST**, **tRPC**, **Drizzle/Prisma**) used at Bask Health. *Fix:* Build 1 small TypeScript + Prisma + REST/tRPC demo API. |
+| **AI / LLM / Agents** | **RAG + Vector DBs + LangChain/LangGraph/LlamaIndex** (Digitals AI, Thrifty AI), **Structured Outputs & Prompt Evals** (Bask Health, Blue Machines), **Multi-agent workflows** (Thrifty AI, IQ Vector) | Strong alignment (LangChain, LangGraph, RAG, Agents, Vector DBs) | **Gap:** **Automated LLM Evaluation Frameworks** (LLM-as-judge rubrics, regression test suites, structured JSON schema validation) and **Speech/Audio tooling** (`librosa`, `torchaudio`, Hugging Face Datasets) for Blue Machines AI. *Fix:* Add an eval script (`ragas` or custom LLM-as-judge pytest suite) to your flagship RAG/agent repo. |
+| **Data & Databases** | **SQL / PostgreSQL** (Quixta, Bask, IQ Vector), **Pandas / Polars / Ray / Spark** (Blue Machines, Quixta) | Strong SQL/Postgres/Mongo/Redis coverage | **Gap:** **Polars / Hugging Face Datasets** for large dataset prep. *Fix:* Document dataset preprocessing benchmarks in one GitHub project. |
+| **Cloud & DevOps** | **AWS** (Digitals AI, Bask Health, Frequency.cx), **Docker** (Quixta), **Linux/Bash/Git** (All) | Strong alignment (Docker, AWS, Git, Linux) | Deploy at least 1 FastAPI + RAG service on AWS (EC2/ECS/Lambda) with Docker + GitHub Actions CI so production deployment is verifiable. |
+
+---
+
+## 7. Resume Customization Recommendations
+
+Tailor **3 role-specific resume variants** from one master resume rather than sending a generic CV:
+
+### Variant A: AI / Generative AI Engineer (Digitals AI, Thrifty AI, Bask Health AI, IQ Vector AI)
+- **Headline:** `AI / Generative AI Engineer | Python · FastAPI · LangChain / LangGraph · RAG · AWS`
+- **Top 2 Projects to Feature:**
+  1. **Production RAG & Tool-Calling Agent System** — Highlight chunking strategy, hybrid vector search, structured JSON outputs, latency/cost optimization, and automated evaluation metrics (accuracy/groundedness).
+  2. **FastAPI + LLM Microservice** — Highlight async REST endpoints, streaming responses, retries/fallbacks, Redis caching, Dockerization, and AWS deployment.
+- **Keywords to Include:** `LLMs`, `RAG`, `Vector Databases`, `LangChain`, `LangGraph`, `LlamaIndex`, `Tool Calling`, `Prompt Engineering`, `Structured Outputs`, `Evaluation Pipelines`, `FastAPI`.
+
+### Variant B: Backend / Python Engineer (Hevo Data, Quixta, Bask Health Backend, Redshot Labs)
+- **Headline:** `Backend Software Engineer | Python · FastAPI / Django · TypeScript / Node.js · PostgreSQL · Docker`
+- **Top 2 Projects to Feature:**
+  1. **API Integration / Data Pipeline Service** — Highlight REST API design, pagination, rate-limit handling, auth flows (OAuth/API keys), PostgreSQL schema/migrations, and unit/integration tests.
+  2. **Scalable Web Backend** — Highlight authentication, background workers (Redis/async), Docker Compose setup, and query optimization.
+- **Keywords to Include:** `REST APIs`, `PostgreSQL`, `SQL`, `Django`, `FastAPI`, `Node.js`, `TypeScript`, `Data Pipelines`, `Concurrency`, `OOP`, `DSA`, `Docker`, `CI/CD`.
+
+### Variant C: AI Data & ML Pipelines (Blue Machines AI, Frequency.cx)
+- **Headline:** `AI / ML Data Engineer | Python · PyTorch · Hugging Face Datasets · Linux · Evaluation Pipelines`
+- **Action:** Emphasize dataset curation/cleaning, reproducible JSONL/manifest pipelines, PyTorch/Scikit-learn modeling, and quantitative metrics (WER, F1, precision/recall).
+
+---
+
+## 8. Customized Cover Letters & Application Emails
+
+> **Safety Gate:** Do not send emails or submit forms automatically. Review placeholders (`[Your Name]`, `[Portfolio/GitHub Link]`, etc.) and approve before submitting.
+
+### 8.1 Template 1 — Generative AI Engineer (for Digitals AI / Thrifty AI)
+
+**Subject:** Application: Generative AI Engineer (SDE I) — [Your Name] | Python, FastAPI, RAG & LangGraph
+
+```text
+Hi [Hiring Team / Recruiter Name],
+
+I am writing to apply for the [Generative AI Engineer / AI Engineer (SDE I)] position at [Digitals AI / Thrifty AI]. As an early-career engineer focused on Python backend development and applied Generative AI, I have built end-to-end LLM applications using FastAPI, LangChain/LangGraph, RAG pipelines, and vector databases.
+
+In my recent project ([Project Name] — [GitHub URL]), I:
+- Built a Retrieval-Augmented Generation pipeline with structured tool-calling and vector search, improving retrieval relevance across [X] documents.
+- Exposed the workflow via an async FastAPI service with response validation, error retries, and Dockerized deployment.
+- Implemented automated evaluation checks to catch hallucinations and measure output reliability before release.
+
+I am excited about [Digitals AI's AI SaaS suite and marketplace / Thrifty AI's enterprise agentic AI solutions] and would welcome the chance to contribute from day one in [Hyderabad (Hybrid) / Noida].
+
+My resume and project links are attached below. Thank you for your time and consideration.
+
+Best regards,
+[Your Name]
+[Phone] | [Email] | [GitHub URL] | [LinkedIn URL]
+```
+
+### 8.2 Template 2 — Remote Junior Backend / Applied AI Engineer (for Bask Health / Quixta)
+
+**Subject:** Application: [Junior Applied AI Engineer / Junior Backend Engineer / Junior Backend & Data Developer] — [Your Name]
+
+```text
+Hi [Company Name] Engineering Team,
+
+I am excited to apply for the [Exact Role Title] role at [Company Name]. Your focus on [API-first telehealth workflows and AI-first engineering / remote-first Python & Django backend systems] aligns closely with how I build software.
+
+Across my engineering projects and internships, I have worked with:
+- Backend APIs & Databases: [Python (FastAPI/Django) / TypeScript & Node.js], REST APIs, and [PostgreSQL/SQL] schema design and migrations.
+- AI & Automation (for AI roles): Integrating LLM APIs with structured outputs, prompt iteration, and backend webhook/service orchestration.
+- Engineering Hygiene: Git workflows, automated testing, Docker, and clear technical documentation.
+
+I thrive in high-ownership remote teams where engineers ship iteratively, validate outputs carefully, and learn directly from code reviews. I have attached my resume and included links to my GitHub repositories below.
+
+Looking forward to hearing from you.
+
+Best regards,
+[Your Name]
+[Phone] | [Email] | [GitHub URL] | [LinkedIn URL]
+```
+
+---
+
+## 9. Structured Application Workflow (Human-in-the-Loop)
+
+Follow this 10-step pipeline for every new opportunity:
+
+1. **Discover** openings across ATS boards (Lever, Workable, Greenhouse, Ashby) and job platforms (Wellfound, Indeed, LinkedIn, Naukri, YC Work at a Startup).
+2. **Verify Active Status** by scraping the live posting URL (`maxAge: 0`) and confirming `200 OK` + active apply form (rejecting `404` or closed boards).
+3. **Analyze Job Description** to extract exact experience floor (`0–2 yrs`), required stack, location/timezone, and compensation.
+4. **Compare Against Candidate Profile** to identify matching skills and missing keywords.
+5. **Score & Rank (0–100%)** using the Section 1 rubric; prioritize scores `>= 85%`.
+6. **Customize Resume** using the matching variant (AI/GenAI, Backend, or AI Data) and mirror verified JD terminology honestly.
+7. **Draft Cover Letter & Email** tailored to the company's actual product and tech stack.
+8. **Human Approval Gate (Mandatory):** Present the tailored resume, message, and verified application URL to the candidate for explicit approval before any submission or outreach.
+9. **Submit via Official Link** (prefer direct ATS links like Workable/Lever/Greenhouse over third-party aggregators).
+10. **Log & Follow Up** in `job_tracker.json` (`New` -> `Shortlisted` -> `To Apply` -> `Applied` -> `Assessment` -> `Interview` -> `Selected` / `Rejected`).
+
+---
+
+## 10. Job Application Tracker
+
+Also exported as a structured JSON file at `d:\LLm_model_checking\Job_search_workflow\job_tracker.json`.
+
+**Allowed Statuses:** `New`, `Shortlisted`, `To Apply`, `Applied`, `Assessment`, `Interview`, `Rejected`, `Selected`
+
+| Company | Role | Match Score | Location | Application Date | Status | Link |
+|---|---|---|---|---|---|---|
+| Digitals AI Inc. | Generative AI Engineer (Freshers 2026/27) | 96% | Hyderabad, India (Hybrid) | — | To Apply | https://apply.workable.com/digitals/j/DFC5FDEFE5/ |
+| Thrifty AI | AI Engineer (SDE I) | 94% | Noida, India (On-site / WFH Flex) | — | To Apply | https://in.indeed.com/viewjob?jk=fc04896bf927a8ac |
+| Bask Health | Junior Applied AI Engineer | 92% | Remote | — | To Apply | https://apply.workable.com/bask-health-1/j/B5B71C8A22/ |
+| Blue Machines AI | AI Data Engineer (Speech & Language) | 90% | Bengaluru, India (On-site) | — | Shortlisted | https://jobs.workable.com/view/vydouyD9TWFkApLwTbhnYc/ai-data-engineer-(speech-%26-language)-in-bengaluru-at-blue-machines-ai |
+| Quixta | Junior Backend & Data Developer | 89% | Remote (India) | — | Shortlisted | https://wellfound.com/jobs/4943182-junior-backend-data-developer |
+| Hevo Data | SDE I (Backend) | 88% | Bengaluru, India (On-site) | — | Shortlisted | https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a |
+| Bask Health | Junior Backend Engineer | 87% | Remote | — | Shortlisted | https://apply.workable.com/bask-health-1/j/007CBE9F1D/ |
+| Hevo Data | Associate SDE Intern | 85% | Bengaluru, India (On-site) | — | Shortlisted | https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a |
+| Redshot Labs | Junior Python Developer | 83% | Remote (US CST) | — | New | https://wellfound.com/jobs/5137371-junior-python-developer |
+| IQ Vector AI | Junior AI Engineer | 81% | Remote (Part-time) | — | New | https://wellfound.com/jobs/5044732-junior-ai-engineer |
+| Frequency.cx | AI Engineer | 79% | Mumbai, India (On-site) | — | New | https://wellfound.com/jobs/4299539-ai-engineer |
+| Quixta | Junior Next.js Developer | 76% | Remote (India) | — | New | https://wellfound.com/jobs/4943180-junior-next-js-developer |
+| LRN Corporation | Software Developer Associate | 74% | Mumbai, India (Hybrid) | — | New | https://jobs.workable.com/view/bM5zqxdHbVCNXJmw189jTd/software-developer-associate-in-mumbai-at-lrn-corporation |
+
+---
+
+## 11. Repeatable Daily Job-Search Automation (24–72h Cycle)
+
+A standalone Python automation script is included at `d:\LLm_model_checking\Job_search_workflow\daily_job_search.py` (uses `FIRECRAWL_API_KEY` from environment variables).
+
+### Daily Runbook (Every 24–72 Hours)
+1. **Fresh Discovery (`posted_within_days: 3` / `tbs: qdr:d` or `qdr:w`):**
+   - Run `jobs_search` across `India` and `remote: true` for Software Engineer, AI Engineer, Backend Engineer, Python Developer.
+   - Run `firecrawl_search` with `tbs: "qdr:w"` across ATS domains (`jobs.lever.co`, `job-boards.greenhouse.io`, `jobs.ashbyhq.com`, `apply.workable.com`) and Indian startup/job boards (`wellfound.com/jobs`, `workatastartup.com`, `instahyre.com`, `cutshort.io`, `naukri.com`, `in.linkedin.com/jobs`).
+2. **Deduplicate:** Normalize URLs and match `(company_normalized, title_normalized)` against `job_tracker.json`.
+3. **Verify Active Status:** Re-scrape or `jobs_search(urls=...)` on candidate links to drop `404` / closed listings and exclude `3+ years` / unpaid postings.
+4. **Score & Rank:** Compute 0–100% skill/experience/location score and append new matches to `job_tracker.json` with status `New` (or `Shortlisted` if score `>= 85%`).
+5. **Daily Digest:** Output the Top 10 active roles and highlight newly posted (`<= 72h`) opportunities for human review.
+
+### Optional Antigravity Scheduling
+You can trigger this daily inside Antigravity using `/schedule` with a prompt such as:
+> *"Run `firecrawl_search` and `jobs_search` for entry-level (0–2 years) Software Engineer, AI Engineer, and Backend Engineer jobs in India or Remote posted in the last 72 hours, verify active URLs, deduplicate against `d:\LLm_model_checking\Job_search_workflow\job_tracker.json`, and summarize the top 10."*
